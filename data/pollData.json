@@ -1,0 +1,33 @@
+{
+  "question": "Which technology do you want to learn next?",
+  "options": [
+    {
+      "id": 1,
+      "text": "React.js",
+      "votes": 5
+    },
+    {
+      "id": 2,
+      "text": "Node.js",
+      "votes": 3
+    },
+    {
+      "id": 3,
+      "text": "Python (AI/ML)",
+      "votes": 0
+    },
+    {
+      "id": 4,
+      "text": "DevOps",
+      "votes": 0
+    },
+    {
+      "id": 5,
+      "text": "Cybersecurity",
+      "votes": 0
+    }
+  ],
+  "voters": [
+    "::1"
+  ]
+}
